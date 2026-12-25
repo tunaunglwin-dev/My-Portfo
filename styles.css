@@ -118,7 +118,6 @@ p, dd { color: var(--muted); line-height: 1.65; }
 .about { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1fr); gap: clamp(2rem, 7vw, 6rem); align-items: center; padding-top: clamp(1.5rem, 4vw, 3.25rem); }
 .about-photo { width: min(100%, 330px); align-self: center; overflow: hidden; border: 1px solid var(--line); border-radius: .6rem; background: #14233b; }
 .about-photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 58%; }
-.about-photo figcaption { padding: .65rem .8rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; line-height: 1.4; }
 .details { margin: 1.5rem 0 0; }
 .details > div { border-top: 1px solid var(--line); padding: .8rem 0; }
 .details dt { font-weight: 700; margin-bottom: .3rem; }

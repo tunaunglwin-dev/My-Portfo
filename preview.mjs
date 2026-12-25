@@ -1,10 +1,11 @@
-import { createReadStream } from 'node:fs';
+import { createReadStream, readFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 
 const files = new Map([
   ['/', ['index.html', 'text/html; charset=utf-8']],
   ['/index.html', ['index.html', 'text/html; charset=utf-8']],
   ['/styles.css', ['styles.css', 'text/css; charset=utf-8']],
+  ['/loading.js', ['loading.js', 'text/javascript; charset=utf-8']],
   ['/badge.js', ['badge.js', 'text/javascript; charset=utf-8']],
   ['/typing.js', ['typing.js', 'text/javascript; charset=utf-8']],
   ['/site.js', ['site.js', 'text/javascript; charset=utf-8']],
@@ -16,8 +17,21 @@ const files = new Map([
     }),
 ]);
 const port = Number(process.env.PORT || 5173);
+const securityHeaders = Object.fromEntries(
+  readFileSync(new URL('./_headers', import.meta.url), 'utf8')
+    .trim().split(/\r?\n/).slice(1)
+    .map(line => {
+      const separator = line.indexOf(':');
+      return [line.slice(0, separator).trim(), line.slice(separator + 1).trim()];
+    }),
+);
 
 createServer((request, response) => {
+  for (const [header, value] of Object.entries(securityHeaders)) response.setHeader(header, value);
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
+    response.writeHead(405, { Allow: 'GET, HEAD' }).end();
+    return;
+  }
   const pathname = new URL(request.url, 'http://localhost').pathname;
   const file = files.get(pathname);
   if (!file) {
