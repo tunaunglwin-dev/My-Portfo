@@ -4,6 +4,8 @@ import { createServer } from 'node:http';
 const files = new Map([
   ['/', ['index.html', 'text/html; charset=utf-8']],
   ['/index.html', ['index.html', 'text/html; charset=utf-8']],
+  ['/favicon.svg', ['favicon.svg', 'image/svg+xml']],
+  ['/favicon.ico', ['favicon.svg', 'image/svg+xml']],
   ['/styles.css', ['styles.css', 'text/css; charset=utf-8']],
   ['/loading.js', ['loading.js', 'text/javascript; charset=utf-8']],
   ['/badge.js', ['badge.js', 'text/javascript; charset=utf-8']],
