@@ -116,8 +116,9 @@ p, dd { color: var(--muted); line-height: 1.65; }
 .section { padding-block: clamp(3rem, 7vw, 5rem); }
 .section h2 { margin: .55rem 0 1rem; font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.05; letter-spacing: -.055em; }
 .about { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1fr); gap: clamp(2rem, 7vw, 6rem); align-items: center; padding-top: clamp(1.5rem, 4vw, 3.25rem); }
-.about-photo { max-width: 300px; overflow: hidden; border-radius: .3rem; }
+.about-photo { width: 100%; max-width: 360px; align-self: start; overflow: hidden; border-radius: .3rem; }
 .about-photo img { width: 100%; height: auto; }
+.about-lead { margin-bottom: .75rem; color: var(--ink); font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 650; line-height: 1.4; }
 .about-followup { margin-top: .8rem; }
 .details { margin: 1.5rem 0 0; }
 .details > div { border-top: 1px solid var(--line); padding: .8rem 0; }
@@ -142,9 +143,17 @@ h3 { font-size: 1.25rem; margin-bottom: .45rem; }
 .project-card { padding: 0; border: 0; min-width: 0; }
 .project-card > img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: .35rem; }
 .project-copy { padding: .95rem 0 1rem; }
-.project-card details { margin-top: 1rem; }
-.project-card summary { color: var(--ice); cursor: pointer; padding-block: .35rem; }
-.project-card summary:hover { text-decoration: underline; text-underline-offset: .25em; }
+.project-details { margin-top: 1rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.project-details summary { display: flex; align-items: center; justify-content: space-between; gap: .65rem; min-height: 44px; padding-block: .48rem; color: var(--ice); cursor: pointer; font-weight: 650; list-style: none; }
+.project-details summary::-webkit-details-marker { display: none; }
+.project-details summary::after { content: "+" / ""; font-size: 1.2rem; line-height: 1; }
+.project-details[open] summary::after { content: "−" / ""; }
+.project-details summary:hover { color: var(--ink); }
+.project-detail-body { padding: .2rem 0 1rem; }
+.project-detail-body h4 { margin: .85rem 0 .35rem; font-size: .9rem; }
+.project-detail-body ul, .responsibilities { margin: .4rem 0 .75rem; padding-inline-start: 1.2rem; color: var(--muted); line-height: 1.55; }
+.project-detail-body li + li, .responsibilities li + li { margin-top: .28rem; }
+.project-detail-body li::marker, .responsibilities li::marker { color: var(--ice); }
 .project-card details[open] img { animation: screenshot-in .22s ease-out; }
 @keyframes screenshot-in { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 .project-card details img { width: 100%; margin-top: .75rem; border-radius: .45rem; }

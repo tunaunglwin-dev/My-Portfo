@@ -88,13 +88,15 @@
       <figure class="about-photo">
         <img src="./assets/portrait.png" alt="Tun Aung Lwin at a cybersecurity event, wearing a blue jacket" width="960" height="1280" loading="lazy">
       </figure>
-      <div>
+      <div class="about-copy">
         <h2 id="about-title">About me</h2>
-        <p>I’m a final-year Computer Science student based in Mandalay. During my internships at GMBF Group and MMtech, I built Flutter interfaces, integrated APIs and payments, and helped test web and mobile applications.</p>
-        <p class="about-followup">I’m also interested in machine learning and computer vision. As part of Team Kairo, I worked on Skino, a skincare wellness project that brings camera capture, image uploads, and scan history into one interface.</p>
+        <p class="about-lead">I build mobile apps and the web services they rely on.</p>
+        <p>I’m a final-year Computer Science student in Mandalay. At GMBF Group, I developed a Flutter app for a bus system and wrote Laravel APIs for bus and hotel systems. At MMtech, I helped turn project requirements into responsive interfaces and supported testing, debugging, and implementation.</p>
+        <p class="about-followup">I’m also interested in how machine learning fits into everyday software. With Team Kairo, I worked on Skino, where guided camera capture and image uploads are part of a skincare wellness workflow.</p>
         <dl class="details">
           <div><dt>Education</dt><dd>Bachelor of Computer Science, University of Computer Studies (Mandalay). Expected graduation in 2027.</dd></div>
-          <div><dt>Certifications</dt><dd>Certified Full-Stack Web Developer and JLPT N3.</dd></div>
+          <div><dt>Certifications</dt><dd>Certified Full-Stack Web Developer, BlueLigh Lab Code Camp.</dd></div>
+          <div><dt>Languages</dt><dd>Diploma in English, Mandalay University of Foreign Languages. Japanese-Language Proficiency Test N3.</dd></div>
         </dl>
       </div>
     </section>
@@ -110,6 +112,15 @@
               <h3>Skino</h3>
               <p>A skincare wellness app with a guided camera and upload flow, routines, and scan history in English and Myanmar.</p>
               <ul class="tags" aria-label="Technologies"><li>Vue.js</li><li>Laravel</li><li>Python</li></ul>
+              <details class="project-details">
+                <summary>Explore Skino</summary>
+                <div class="project-detail-body">
+                  <p>Team Kairo built Skino around a repeatable skincare routine. Users can capture a photo or upload one, review results, and revisit past scans.</p>
+                  <h4>What’s inside</h4>
+                  <ul><li>Guided camera capture and image upload</li><li>Routine suggestions and scan history</li><li>English and Myanmar interfaces</li></ul>
+                  <p>Skino provides skincare wellness guidance.</p>
+                </div>
+              </details>
             </div>
           </article>
           <article class="work-card project-card">
@@ -119,6 +130,14 @@
               <h3>LunaMoon</h3>
               <p>English and Japanese video courses with chapter access and dedicated tools for students, teachers, and administrators.</p>
               <ul class="tags" aria-label="Technologies"><li>Vue.js</li><li>Laravel</li><li>MySQL</li><li>Mux</li></ul>
+              <details class="project-details">
+                <summary>Explore LunaMoon</summary>
+                <div class="project-detail-body">
+                  <p>LunaMoon organizes English and Japanese courses into chapters. Students follow lessons, while teachers and administrators have separate tools for course content and access.</p>
+                  <h4>What’s inside</h4>
+                  <ul><li>Chapter-based lessons and premium-access requests</li><li>Student, teacher, and administrator workflows</li><li>Video publishing and Mux streaming integration</li></ul>
+                </div>
+              </details>
             </div>
           </article>
           <article class="work-card project-card">
@@ -128,7 +147,15 @@
               <h3>FactoryFlow</h3>
               <p>An ERP prototype connecting inventory and production planning with purchasing, sales, and accounting. The screenshots show demo records.</p>
               <ul class="tags" aria-label="Technologies"><li>Vue.js</li><li>ASP.NET Core</li><li>MySQL</li></ul>
-              <details><summary>View dashboard screenshot</summary><img src="./assets/projects/factoryflow-home.jpg" alt="FactoryFlow overview dashboard using demo data" loading="lazy"></details>
+              <details class="project-details">
+                <summary>Explore FactoryFlow</summary>
+                <div class="project-detail-body">
+                  <p>FactoryFlow demonstrates how a small manufacturer could plan production and track the materials, orders, and transactions tied to it.</p>
+                  <h4>What’s inside</h4>
+                  <ul><li>Product catalog and bills of materials</li><li>Production planning, inventory, and order tracking</li><li>Purchasing, sales, and accounting modules</li></ul>
+                  <img src="./assets/projects/factoryflow-home.jpg" alt="FactoryFlow overview dashboard using demo data" loading="lazy">
+                </div>
+              </details>
             </div>
           </article>
           <article class="work-card project-card">
@@ -138,6 +165,15 @@
               <h3>Thu Nge Daw Taw Ya</h3>
               <p>A registration system for three levels of Dhamma examinations, with returning-candidate lookup by roll number and exam year.</p>
               <ul class="tags" aria-label="Technologies"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+              <details class="project-details">
+                <summary>Explore Thu Nge Daw Taw Ya</summary>
+                <div class="project-detail-body">
+                  <p>The system gives Dhamma examination candidates an online route to register across three levels. Returning candidates can look up an existing record by roll number and exam year.</p>
+                  <h4>What’s inside</h4>
+                  <ul><li>Registration for three examination levels</li><li>Returning-candidate lookup</li><li>PHP forms and MySQL registration records</li></ul>
+                  <p>The project earned third prize at a university hackathon.</p>
+                </div>
+              </details>
             </div>
           </article>
         </div>
@@ -151,8 +187,12 @@
             <p class="timeline-period">Sep–Dec 2026</p>
             <div class="timeline-copy">
             <p class="eyebrow">GMBF Group · Full-stack developer intern</p>
-            <h3>Bus system mobile app</h3>
-            <p>Built a Flutter app for a bus system, developed Laravel APIs for bus and hotel systems, and worked with the team on payments and a mini app.</p>
+            <h3>Bus app, payments, and backend APIs</h3>
+            <ul class="responsibilities">
+              <li>Developed a Flutter mobile app for a bus system.</li>
+              <li>Built Laravel APIs for the bus and hotel systems.</li>
+              <li>Worked with the development team to integrate payment functionality into the bus app, build a mini app, and connect APIs.</li>
+            </ul>
             <ul class="tags" aria-label="Technologies"><li>Flutter</li><li>Laravel</li><li>API integration</li></ul>
             </div>
           </li>
@@ -161,7 +201,11 @@
             <div class="timeline-copy">
             <p class="eyebrow">MMtech Software Company · Internship</p>
             <h3>Web and mobile development</h3>
-            <p>Built responsive interfaces, integrated APIs, and supported testing and debugging on Flutter and Odoo 17 projects.</p>
+            <ul class="responsibilities">
+              <li>Built responsive interfaces and integrated APIs for data management on Flutter and Odoo 17 projects.</li>
+              <li>Supported backend work, database tasks, testing, and debugging.</li>
+              <li>Participated in client meetings, Odoo functional training, and system implementation.</li>
+            </ul>
             <ul class="tags" aria-label="Technologies"><li>Flutter</li><li>Odoo 17</li><li>Testing</li></ul>
             </div>
           </li>
@@ -170,7 +214,11 @@
             <div class="timeline-copy">
             <p class="eyebrow">BBS NGO · Field work</p>
             <h3>Registration and reporting</h3>
-            <p>Supported beneficiary registration and distribution, maintained digital records, and coordinated with field teams and local communities.</p>
+            <ul class="responsibilities">
+              <li>Supported beneficiary registration and multipurpose cash assistance distribution.</li>
+              <li>Maintained digital records and prepared daily reports.</li>
+              <li>Coordinated communication between field teams and local communities.</li>
+            </ul>
             </div>
           </li>
         </ol>
