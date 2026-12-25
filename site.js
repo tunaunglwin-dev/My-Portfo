@@ -47,7 +47,19 @@ function highlightSection() {
   }
 }
 
-addEventListener('hashchange', highlightSection);
+let sectionTransition;
+addEventListener('hashchange', () => {
+  highlightSection();
+  sectionTransition?.cancel();
+  if (siteMotion.matches) return;
+  const section = [...document.querySelectorAll('main > section[id]')]
+    .find(item => '#' + item.id === location.hash);
+  if (!section) return;
+  sectionTransition = section.animate([
+    { clipPath: 'inset(0 9% 0 0)', opacity: .65 },
+    { clipPath: 'inset(0)', opacity: 1 },
+  ], { duration: 320, easing: 'cubic-bezier(.2,.7,.2,1)' });
+});
 highlightSection();
 revealHome();
 
