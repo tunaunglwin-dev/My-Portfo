@@ -1,0 +1,9 @@
+{
+  "name": "tun-aung-lwin-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node preview.mjs",
+    "build": "node build.mjs"
+  }
+}
